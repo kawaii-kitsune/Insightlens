@@ -11,7 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.91.0",
+    "@supabase/supabase-js": "^2.91.1",
     "chart.js": "^4.5.1",
     "clsx": "^2.1.1",
     "ml-kmeans": "^7.0.0",
